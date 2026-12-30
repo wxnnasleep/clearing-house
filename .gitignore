@@ -1,0 +1,35 @@
+# --- Editors and OS ---
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# --- Go build and profiling output ---
+bin/
+*.test
+*.out
+coverage.*
+*.prof
+*.pprof
+
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+
+# --- Python (risk/) ---
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Scala / Spark (analytics/) ---
+target/
+.bsp/
+.metals/
+.bloop/
+spark-warehouse/
+metastore_db/
+derby.log
